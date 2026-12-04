@@ -3,8 +3,8 @@
     "DHL@bobbomers.nl": {
       "updates": [
         {
-          "version": "3.0.1",
-          "update_link": "https://raw.githubusercontent.com/BBomers/DHL-Helper-Updates/main/DHL_Helper_AUTH-3.0.1.xpi"
+          "version": "4.0",
+          "update_link": "https://raw.githubusercontent.com/BBomers/DHL-Helper-Updates/main/DHL_Helper_AUTH-4.0.xpi"
         }
       ]
     }
